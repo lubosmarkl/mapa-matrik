@@ -1,0 +1,511 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5555",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5555",
+ "signature": "Drahany NOZ 1704–1772",
+ "parish": "Drahany",
+ "district": "Prostějov",
+ "places": [
+  "Drahany",
+  "Bousín",
+  "Březina",
+  "Niva",
+  "Nové Sady",
+  "Otinoves",
+  "Rozstání"
+ ],
+ "place_codes": {
+  "Drahany": 31526,
+  "Bousín": 8648,
+  "Březina": 106615,
+  "Niva": 104663,
+  "Nové Sady": 106623,
+  "Otinoves": 116556,
+  "Rozstání": 142492
+ },
+ "aliases": {
+  "Niva": [
+   "Hartmanice",
+   "Hartmanitz"
+  ],
+  "Otinoves": [
+   "Ottenschlag"
+  ],
+  "Rozstání": [
+   "Rostein"
+  ],
+  "Nové Sady": [
+   "Nebstich"
+  ]
+ },
+ "records": {
+  "N": "1706–1772",
+  "O": "1705–1772",
+  "Z": "1704–1772"
+ },
+ "scans": 381,
+ "language": "čeština, latina",
+ "order": "chronological",
+ "index": null,
+ "points": [
+  {
+   "scan": 1,
+   "note": "úvodní snímek",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "–III",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1709,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1710,
+   "months": "–X",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1710,
+   "year_to": 1711,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1713,
+   "year_to": 1714,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1714,
+   "year_to": 1715,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1716,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1716,
+   "year_to": 1717,
+   "months": "XII–",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "months": "IX–III",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1718,
+   "months": "III–IX",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1718,
+   "year_to": 1719,
+   "months": "IX–V",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "V–IV",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1720,
+   "months": "IV–X",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "X–V",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1721,
+   "months": "V–XII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "XII–VI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1722,
+   "months": "VI–XII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "X–II",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1723,
+   "months": "II–VI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1723,
+   "months": "VI–XI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "XII–VII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "VII–I",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1706,
+   "months": "XI",
+   "page": "437",
+   "note": "sn. 222–227 = str. 437–446, 11/1706 – 6/1714",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1770,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1713,
+   "year_to": 1716,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1716,
+   "year_to": 1719,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1723,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1723,
+   "months": "I–VIII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "X–IX",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "X–IV",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "V–III",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "III–II",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1727,
+   "months": "III–VIII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "VIII–V",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "VI–V",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "V–V",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "V–I",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1731,
+   "months": "I–VI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "VI–VIII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "X–VI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "VI–IV",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "IV–II",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1735,
+   "months": "II–XII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1736,
+   "months": "I–XI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XII–IX",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "X–VIII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "VIII–VIII",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "VIII–IX",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1743,
+   "months": "XI–I",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "II–XI",
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1744,
+   "year_to": 1746,
+   "by": "lubosmarkl"
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "V–V",
+   "by": "lubosmarkl"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "1–~210",
+   "type": "N",
+   "years": "1706–1772"
+  },
+  {
+   "scans": "~220–~290",
+   "type": "O",
+   "years": "1705–1772"
+  },
+  {
+   "scans": "~295–381",
+   "type": "Z",
+   "years": "1704–1772"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku.",
+  "Hranice oddílů odhadnuté z bodů.",
+  "Rozstání patřilo k faře do 1786 (pak vlastní matriky, MZA 9708 an.).",
+  "Zemřelí sn. 307–308: místy silně prosvítá."
+ ],
+ "sources": [
+  {
+   "by": "lubosmarkl",
+   "date": "2026-12-20"
+  }
+ ]
+}
